@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Onik Howlader - CV</title>
+<style>
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #2b2b2b;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+  .page {
+    display: flex;
+    width: 210mm;
+    min-height: 297mm;
+  }
+  /* Sidebar */
+  .sidebar {
+    width: 68mm;
+    background: #f1f5f9;
+    color: #374151;
+    padding: 10mm 7mm;
+    border-right: 1px solid #e2e8f0;
+  }
+  .photo-wrap {
+    width: 36mm;
+    height: 36mm;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 6mm auto;
+    border: 2px solid #cbd5e1;
+  }
+  .photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+  }
+  .sidebar h1 {
+    font-size: 13pt;
+    text-align: center;
+    margin: 0 0 1mm 0;
+    color: #1f2937;
+    letter-spacing: 0.3px;
+  }
+  .sidebar .role {
+    text-align: center;
+    font-size: 8.3pt;
+    color: #2563eb;
+    margin-bottom: 7mm;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .side-section { margin-bottom: 6mm; }
+  .side-section h2 {
+    font-size: 9.3pt;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 1.5mm;
+    margin: 0 0 3mm 0;
+  }
+  .contact-item {
+    font-size: 8.6pt;
+    margin-bottom: 2.3mm;
+    word-break: break-word;
+    color: #4b5563;
+  }
+  .contact-item a { color: #4b5563; text-decoration: none; }
+  .skill-tag {
+    display: inline-block;
+    background: #e2e8f0;
+    color: #334155;
+    font-size: 7.8pt;
+    padding: 1.3mm 2.3mm;
+    border-radius: 2.5px;
+    margin: 0 1.3mm 1.3mm 0;
+  }
+  .lang-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.6pt;
+    margin-bottom: 2mm;
+    color: #4b5563;
+  }
+  .bar {
+    background: #e2e8f0;
+    height: 2.2mm;
+    border-radius: 2px;
+    margin-top: 1mm;
+    overflow: hidden;
+  }
+  .bar-fill { background: #2563eb; height: 100%; }
+  .personal-item {
+    font-size: 8.3pt;
+    margin-bottom: 1.8mm;
+    color: #4b5563;
+  }
+  .personal-item b { color: #1f2937; font-weight: 600; }
+
+  /* Main content */
+  .main {
+    flex: 1;
+    padding: 10mm 9mm;
+  }
+  .main h2 {
+    font-size: 11pt;
+    color: #1f2937;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #1f2937;
+    padding-bottom: 1.5mm;
+    margin: 0 0 3.5mm 0;
+  }
+  .section { margin-bottom: 7mm; }
+  .summary { font-size: 9.6pt; color: #374151; text-align: justify; }
+
+  .edu-item {
+    margin-bottom: 4mm;
+    padding-left: 3mm;
+    border-left: 2px solid #d1d5db;
+  }
+  .edu-title { font-weight: 700; font-size: 9.8pt; color: #1f2937; }
+  .edu-meta { font-size: 8.6pt; color: #6b7280; margin-top: 0.5mm; }
+  .edu-gpa { font-size: 8.6pt; color: #374151; margin-top: 0.5mm; }
+
+  table.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.8pt;
+  }
+  table.skills-table td {
+    padding: 1.3mm 0;
+    vertical-align: top;
+  }
+  table.skills-table td.label {
+    width: 30mm;
+    font-weight: 700;
+    color: #1f2937;
+  }
+
+  .declaration {
+    font-size: 8.4pt;
+    color: #4b5563;
+    font-style: italic;
+    margin-top: 3mm;
+    border-top: 1px solid #d1d5db;
+    padding-top: 3mm;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="photo-wrap">
+      <img src="photo.jpeg" alt="Onik Howlader">
+    </div>
+    <h1>Onik Howlader</h1>
+    <div class="role">Senior Web Developer</div>
+
+    <div class="side-section">
+      <h2>Contact</h2>
+      <div class="contact-item">+880 1879 133 24</div>
+      <div class="contact-item">mdtahsanislamonik6@gmail.com</div>
+      <div class="contact-item">Barisal Sadar Upazila, Barisal, Bangladesh</div>
+      <div class="contact-item"><a href="https://github.com/Onik-Howlader">github.com/Onik-Howlader</a></div>
+      <div class="contact-item"><a href="https://www.linkedin.com/in/onik-howlader-cse06">linkedin.com/in/onik-howlader-cse06</a></div>
+    </div>
+
+    <div class="side-section">
+      <h2>Technical Skills</h2>
+      <span class="skill-tag">HTML5</span>
+      <span class="skill-tag">CSS</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">PHP (OOP)</span>
+      <span class="skill-tag">Bootstrap</span>
+      <span class="skill-tag">Tailwind CSS</span>
+      <span class="skill-tag">C</span>
+      <span class="skill-tag">C++</span>
+      <span class="skill-tag">MySQL</span>
+      <span class="skill-tag">Git &amp; GitHub</span>
+      <span class="skill-tag">VS Code</span>
+    </div>
+
+    <div class="side-section">
+      <h2>Software Skills</h2>
+      <span class="skill-tag">MS Word</span>
+      <span class="skill-tag">MS Office</span>
+      <span class="skill-tag">MS PowerPoint</span>
+    </div>
+
+    <div class="side-section">
+      <h2>Languages</h2>
+      <div class="lang-row"><span>Bangla</span><span>Native</span></div>
+      <div class="bar"><div class="bar-fill" style="width:100%"></div></div>
+      <div class="lang-row" style="margin-top:2.5mm;"><span>English</span><span>Working</span></div>
+      <div class="bar"><div class="bar-fill" style="width:55%"></div></div>
+    </div>
+
+    <div class="side-section">
+      <h2>Personal Info</h2>
+      <div class="personal-item"><b>Father:</b> Md. Farukh Howlader</div>
+      <div class="personal-item"><b>Mother:</b> Alo Begum</div>
+      <div class="personal-item"><b>Date of Birth:</b> 01 Jan 2004</div>
+      <div class="personal-item"><b>Nationality:</b> Bangladeshi</div>
+      <div class="personal-item"><b>Religion:</b> Islam</div>
+      <div class="personal-item"><b>Marital Status:</b> Unmarried</div>
+      <div class="personal-item"><b>Blood Group:</b> O+</div>
+      <div class="personal-item"><b>Permanent Address:</b> Vill- Billobari, Ward No-09, Post-Gonopara, P/S-Airport, Barisal Sadar, Barisal</div>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <div class="section">
+      <h2>Profile Summary</h2>
+      <div class="summary">
+        Senior Web Developer specializing in front-end development, experienced with all
+        stages of the development cycle for dynamic web projects. Well-versed in numerous
+        programming languages including HTML5, PHP (OOP), JavaScript, CSS, and MySQL.
+        Strong background in project management and customer relations.
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+
+      <div class="edu-item">
+        <div class="edu-title">Bachelor of Science &mdash; Computer Science &amp; Engineering (Software Engineering)</div>
+        <div class="edu-meta">University of Global Village &bull; Ongoing since 2022</div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-title">Higher Secondary Certificate (H.S.C.)</div>
+        <div class="edu-meta">Technical Board &bull; 2021</div>
+        <div class="edu-gpa">GPA: 4.75</div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-title">Secondary School Certificate (S.S.C.)</div>
+        <div class="edu-meta">Technical Board &bull; 2019</div>
+        <div class="edu-gpa">GPA: 4.64</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Skills Overview</h2>
+      <table class="skills-table">
+        <tr><td class="label">Front-End</td><td>HTML5, CSS, JavaScript, Bootstrap, Tailwind CSS</td></tr>
+        <tr><td class="label">Back-End</td><td>PHP (Object-Oriented Programming)</td></tr>
+        <tr><td class="label">Programming</td><td>C, C++</td></tr>
+        <tr><td class="label">Database</td><td>MySQL</td></tr>
+        <tr><td class="label">Tools &amp; Platforms</td><td>Git &amp; GitHub, VS Code</td></tr>
+        <tr><td class="label">Office Suite</td><td>MS Word, MS Office, MS PowerPoint</td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Strengths</h2>
+      <div class="summary">
+        Full development-cycle experience on dynamic web projects, strong project
+        management ability, and a customer-focused approach to client relations.
+      </div>
+    </div>
+
+    <div class="declaration">
+      I declare that all the information given in this curriculum vitae is, to the best
+      of my knowledge and belief, true and correct.
+      <br><br>
+      <b>Onik Howlader</b>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
